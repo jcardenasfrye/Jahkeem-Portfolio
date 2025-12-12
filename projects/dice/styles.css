@@ -1,0 +1,49 @@
+body {
+    background-color: #1f1f28;
+    color: #e6faff;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+.title {
+    font-size: 2.5rem;
+    color: #33e1ff;
+    text-shadow: 0 0 12px #33e1ff;
+}
+
+.rules {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.dice-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.dice-img {
+    width: 130px;
+    filter: drop-shadow(0 0 10px black);
+    transition: transform 0.2s;
+}
+
+.dice-img:hover {
+    transform: scale(1.05);
+}
+
+.round-text {
+    margin-top: 20px;
+    font-size: 1.3rem;
+}
+
+.final-text {
+    font-size: 1.5rem;
+    margin-top: 30px;
+    color: #ffd86b;
+}
+
+.footer-text {
+    font-size: 0.9rem;
+    opacity: 0.8;
+}

@@ -1,0 +1,55 @@
+:root{
+  --ink:#0b1220;
+  --muted:#64748b;
+}
+html { scroll-behavior:smooth; }
+body{
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: var(--ink);
+}
+.nav-blur{
+  background: rgba(11,18,32,.78);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+.navbar-brand{
+  font-family:'Poppins', system-ui;
+  font-weight:700;
+  letter-spacing:-.02em;
+}
+.hero{
+  padding-top:6.5rem;
+  padding-bottom:4.5rem;
+  color:#fff;
+  background: radial-gradient(1200px 600px at 10% 10%, rgba(29,78,216,.55), transparent 60%),
+              radial-gradient(1200px 600px at 90% 20%, rgba(15,118,110,.55), transparent 60%),
+              linear-gradient(180deg, #0b1220, #060913);
+  position:relative;
+  overflow:hidden;
+}
+.hero .kicker{
+  color: rgba(255,255,255,.85);
+  text-transform:uppercase;
+  letter-spacing:.12em;
+  font-weight:700;
+  font-size:.85rem;
+}
+.hero .lead{ color: rgba(255,255,255,.88); max-width: 56ch; }
+.hero-wave{
+  position:absolute; left:-10%; right:-10%; bottom:-1px; height:80px;
+  background: linear-gradient(180deg, transparent, rgba(255,255,255,.06));
+  transform: skewY(-2deg);
+}
+.glass{ background: rgba(255,255,255,.92); border-radius:18px; border:1px solid rgba(255,255,255,.35); }
+.section{ padding:4rem 0; }
+.section-alt{ background:#f8fafc; }
+.section-title{ font-family:'Poppins', system-ui; font-weight:700; letter-spacing:-.02em; }
+.section-subtitle{ color: var(--muted); max-width: 70ch; }
+.project-card{ border-radius:18px; border:1px solid #e2e8f0; }
+.process-card, .contact-card{
+  background:#fff; border:1px solid #e2e8f0; border-radius:18px; padding:1.25rem;
+  box-shadow: 0 10px 20px rgba(2,6,23,.04);
+}
+.footer{ color: var(--muted); }
+.skip-link{ position:absolute; left:-999px; top:auto; width:1px; height:1px; overflow:hidden; }
+.skip-link:focus{ left:1rem; top:1rem; width:auto; height:auto; padding:.5rem .75rem; background:#fff; border-radius:.5rem; z-index:2000; border:1px solid #e2e8f0; }

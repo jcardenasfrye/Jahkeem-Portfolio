@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript Dice Lab</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="container text-center mt-5">
+
+        <h1 class="title">Let's Roll the Dice!</h1>
+        <p class="rules">
+            If the dice add to 9 or above, <strong>you win $5!</strong><br />
+            If the dice add to 5 or less, <strong>I win $5.</strong><br />
+            Ready to play?
+        </p>
+
+        <button class="btn btn-warning mb-4" onclick="startGame()">Start Game</button>
+
+        <div id="roundResult" class="round-text"></div>
+
+        <div class="dice-container">
+            <img id="dice1" class="dice-img" src="images/dice1.png">
+            <img id="dice2" class="dice-img" src="images/dice2.png">
+        </div>
+
+        <div id="finalResult" class="final-text mt-4"></div>
+
+        <footer class="footer-text mt-5">
+            COGS3 — Dice Game — Jahkeem Cardenas-Frye — 11/21/2025
+        </footer>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
